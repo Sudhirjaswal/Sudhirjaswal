@@ -68,8 +68,8 @@
 
 ## 🔗 Connect With Me  
 
-- 💼 LinkedIn: (Add your link)  
-- 📧 Email: (Add your email)  
+- 💼 LinkedIn: (https://www.linkedin.com/in/sudhir-jaswal-542839290/)  
+- 📧 Email: (sudhirjaswal01@gmail.com)  
 
 ---
 
